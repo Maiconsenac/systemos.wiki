@@ -1,3 +1,7 @@
+**Aluno:** Maicon Resende Martins
+**Coordenador**: Prof. Edécio Fernando Iepsen
+
+
 **MOTIVAÇÃO**
 
 Com o grande crescimento de empresas no setor de prestação de serviço, surgiu-se a necessidade de um software de ordem serviço no qual seria disponibilizado gratuitamente para fins de divulgação do nome da empresa desenvolvedora com intenções de futuramente após sua popularidade desenvolver mais funcionalidades com custo para o cliente final. 
