@@ -11,7 +11,7 @@ Com o grande crescimento de empresas no setor de prestação de serviço, surgiu
 
 **JUSTIFICATIVA**
 
-O crescente uso de sistemas e aumento de registros de empresas, surgiu-se a ideia de disponibilizar um modulo gratuito para fins de divulgação da empresa desenvolvedora. 
+Com a necessidade de implantar para uso próprio em minha empresa um Sistema de Controle e Gerenciamento de Ordem de Serviço, no qual o cliente poderá acompanhar o Status de seu equipamento, Aprovar e/ou Reprovar Orçamento e também qualidade o atendimento para que possamos melhorar o atendimento.  
 
 **OBJETIVOS GERAL**
 
@@ -24,14 +24,17 @@ Possuir-se um sistema de controle geral de Ordem de Serviço Web, com Cadastro d
 **LEVANTAMENTO FUNCIONAIS**
 
 - Login 
-- Cadastro de Cliente;
-- Cadastro de Usuários;
-- Cadastro de Equipamentos;
-- Envio de E-mail para o Cliente;
-- Cadastro de Fornecedores;
-- Consulta de Clientes;
-- Consulta Fornecedores;
+- Cadastrar de Cliente;
+- Cadastrar de Usuários;
+- Cadastrar de Equipamentos;
+- Envio de E-mail para o Cliente com o Status do Equipamento;
+- Cadastrar de Fornecedores;
+- Consultar Clientes;
+- Consultar Fornecedores;
 - Relatórios de Faturamento;
+- Mostrar Status da OS para Cliente;
+- Solicitar Aprovação e/ou reprovação;
+- Avaliar Atendimento; 
 
 **LEVANTAMENTO NÃO FUNCIONAIS**
 
