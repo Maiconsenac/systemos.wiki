@@ -7,7 +7,7 @@
 
 **MOTIVAÇÃO**
 
-Com o grande crescimento de empresas no setor de prestação de serviço, surgiu-se a necessidade de um software de ordem serviço no qual seria disponibilizado gratuitamente para fins de divulgação do nome da empresa desenvolvedora com intenções de futuramente após sua popularidade desenvolver mais funcionalidades com custo para o cliente final. 
+Com a necessidade de implantar um Software de Controle e Gerenciamento de Ordens de Serviço, no qual o cliente terá a possibilidade de acompanhar, aprovar ou reprovar a Ordem de Serviço através de Desktop ou SmartPhone.  
 
 **JUSTIFICATIVA**
 
