@@ -11,7 +11,7 @@ Com o grande crescimento de empresas no setor de prestação de serviço, surgiu
 
 **JUSTIFICATIVA**
 
-Com a necessidade de implantar para uso próprio em minha empresa um Sistema de Controle e Gerenciamento de Ordem de Serviço, no qual o cliente poderá acompanhar o Status de seu equipamento, Aprovar e/ou Reprovar Orçamento e também qualidade o atendimento para que possamos melhorar o atendimento.  
+Com a necessidade de implantar para uso próprio em minha empresa um Sistema de Controle e Gerenciamento de Ordem de Serviço, no qual o cliente poderá acompanhar o Status de seu equipamento, Aprovar e/ou Reprovar Orçamento e também qualificar o atendimento para que possamos melhorar o atendimento.  
 
 **OBJETIVOS GERAL**
 
