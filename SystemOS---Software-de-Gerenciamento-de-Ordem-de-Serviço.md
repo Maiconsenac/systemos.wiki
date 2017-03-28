@@ -7,7 +7,7 @@
 
 **MOTIVAÇÃO**
 
-Com a necessidade de implantar um Software de Controle e Gerenciamento de Ordens de Serviço, no qual o cliente terá a possibilidade de acompanhar, aprovar ou reprovar a Ordem de Serviço através de Desktop ou SmartPhone e também a possibilidade de qualificar o atendimento para que possamos melhorar o nosso atendimento. 
+Com a necessidade de implantar um Software de Controle e Gerenciamento de Ordens de Serviço, no qual o cliente terá a possibilidade de acompanhar, aprovar ou reprovar a Ordem de Serviço através de Desktop ou SmartPhone e também a possibilidade de qualificar o atendimento para que possamos estar em constante melhora.  
 
 **JUSTIFICATIVA**
 
